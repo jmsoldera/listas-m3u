@@ -1,0 +1,315 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="adultswim" tvg-name="Adult Swim" tvg-logo="https://vipcanais.net/images/adultswim.png" group-title="Infantis",Adult Swim
+https://d1-0211.cdnvipcanais.xyz/adultswim/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="aee" tvg-name="A&E" tvg-logo="https://vipcanais.net/images/aee.png" group-title="Filmes e Séries",A&E
+https://d1-0211.cdnvipcanais.xyz/aee/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="afazenda01" tvg-name="A Fazenda 01" tvg-logo="https://vipcanais.net/images/afazenda.png" group-title="Reality",A Fazenda 01
+https://d1-0211.cdnvipcanais.xyz/afazenda01/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="afazenda02" tvg-name="A Fazenda 02" tvg-logo="https://vipcanais.net/images/afazenda.png" group-title="Reality",A Fazenda 02
+https://d1-0211.cdnvipcanais.xyz/afazenda02/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="afazenda03" tvg-name="A Fazenda 03" tvg-logo="https://vipcanais.net/images/afazenda.png" group-title="Reality",A Fazenda 03
+https://d1-0211.cdnvipcanais.xyz/afazenda03/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="afazenda04" tvg-name="A Fazenda 04" tvg-logo="https://vipcanais.net/images/afazenda.png" group-title="Reality",A Fazenda 04
+https://d1-0211.cdnvipcanais.xyz/afazenda04/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="afazenda05" tvg-name="A Fazenda 05" tvg-logo="https://vipcanais.net/images/afazenda.png" group-title="Reality",A Fazenda 05
+https://d1-0211.cdnvipcanais.xyz/afazenda05/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="afazenda06" tvg-name="A Fazenda 06" tvg-logo="https://vipcanais.net/images/afazenda.png" group-title="Reality",A Fazenda 06
+https://d1-0211.cdnvipcanais.xyz/afazenda06/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="amazonprimevideo" tvg-name="Amazon Prime" tvg-logo="https://vipcanais.net/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime
+https://d1-0211.cdnvipcanais.xyz/amazonprimevideo/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="amazonprimevideo02" tvg-name="Amazon Prime 02" tvg-logo="https://vipcanais.net/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime 02
+https://d1-0211.cdnvipcanais.xyz/amazonprimevideo02/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="amazonprimevideo03" tvg-name="Amazon Prime 03" tvg-logo="https://vipcanais.net/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime 03
+https://d1-0211.cdnvipcanais.xyz/amazonprimevideo03/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="amazonprimevideo04" tvg-name="Amazon Prime 04" tvg-logo="https://vipcanais.net/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime 04
+https://d1-0211.cdnvipcanais.xyz/amazonprimevideo04/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="amazonprimevideo05" tvg-name="Amazon Prime 05" tvg-logo="https://vipcanais.net/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime 05
+https://d1-0211.cdnvipcanais.xyz/amazonprimevideo05/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="amc" tvg-name="AMC" tvg-logo="https://vipcanais.net/images/amc.png" group-title="Filmes e Séries",AMC
+https://d1-0211.cdnvipcanais.xyz/amc/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="amcseries" tvg-name="AMC Séries" tvg-logo="https://vipcanais.net/images/amcseries.png" group-title="Filmes e Séries",AMC Séries
+https://d1-0211.cdnvipcanais.xyz/amcseries/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="animalplanet" tvg-name="Animal Planet" tvg-logo="https://vipcanais.net/images/animalplanet.png" group-title="Variedades",Animal Planet
+https://d1-0211.cdnvipcanais.xyz/animalplanet/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="appletv01" tvg-name="Apple TV 01" tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 01
+https://d1-0211.cdnvipcanais.xyz/appletv01/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="appletv02" tvg-name="Apple TV 02" tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 02
+https://d1-0211.cdnvipcanais.xyz/appletv02/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="appletv03" tvg-name="Apple TV 03" tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 03
+https://d1-0211.cdnvipcanais.xyz/appletv03/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="appletv04" tvg-name="Apple TV 04" tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 04
+https://d1-0211.cdnvipcanais.xyz/appletv04/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="appletv05" tvg-name="Apple TV 05" tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 05
+https://d1-0211.cdnvipcanais.xyz/appletv05/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="appletv06" tvg-name="Apple TV 06" tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 06
+https://d1-0211.cdnvipcanais.xyz/appletv06/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="axn" tvg-name="AXN" tvg-logo="https://vipcanais.net/images/axn.png" group-title="Filmes e Séries",AXN
+https://d1-0211.cdnvipcanais.xyz/axn/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="bandnews" tvg-name="BandNews" tvg-logo="https://vipcanais.net/images/bandnews.png" group-title="Notícias",BandNews
+https://d1-0211.cdnvipcanais.xyz/bandnews/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="bandsp" tvg-name="Band SP" tvg-logo="https://vipcanais.net/images/bandsp.png" group-title="Abertos",Band SP
+https://d1-0211.cdnvipcanais.xyz/bandsp/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="bandsports" tvg-name="BandSports" tvg-logo="https://vipcanais.net/images/bandsports.png" group-title="Esportes",BandSports
+https://d1-0211.cdnvipcanais.xyz/bandsports/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="canalbrasil" tvg-name="Canal Brasil" tvg-logo="https://vipcanais.net/images/canalbrasil.png" group-title="Variedades",Canal Brasil
+https://d1-0211.cdnvipcanais.xyz/canalbrasil/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="canalfutura" tvg-name="Canal Futura" tvg-logo="https://vipcanais.net/images/canalfutura.webp" group-title="Variedades",Canal Futura
+https://d1-0211.cdnvipcanais.xyz/canalfutura/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="canalgoat" tvg-name="Canal GOAT" tvg-logo="https://vipcanais.net/images/canalgoat.png" group-title="Esportes",Canal GOAT
+https://d1-0211.cdnvipcanais.xyz/canalgoat/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="canaloff" tvg-name="Canal OFF" tvg-logo="https://vipcanais.net/images/canaloff.png" group-title="Esportes",Canal OFF
+https://d1-0211.cdnvipcanais.xyz/canaloff/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cancaonova" tvg-name="Canção Nova" tvg-logo="https://vipcanais.net/images/cancaonova.png" group-title="Religiosos",Canção Nova
+https://d1-0211.cdnvipcanais.xyz/cancaonova/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cartoonnetwork" tvg-name="Cartoon Network" tvg-logo="https://vipcanais.net/images/cartoonnetwork.png" group-title="Infantis",Cartoon Network
+https://d1-0211.cdnvipcanais.xyz/cartoonnetwork/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cartoonito" tvg-name="Cartoonito" tvg-logo="https://vipcanais.net/images/cartoonito.png" group-title="Infantis",Cartoonito
+https://d1-0211.cdnvipcanais.xyz/cartoonito/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cazetv" tvg-name="CazéTV" tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV
+https://d1-0211.cdnvipcanais.xyz/cazetv/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cazetv2" tvg-name="CazéTV 2" tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 2
+https://d1-0211.cdnvipcanais.xyz/cazetv2/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cazetv3" tvg-name="CazéTV 3" tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 3
+https://d1-0211.cdnvipcanais.xyz/cazetv3/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cazetv4" tvg-name="CazéTV 4" tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 4
+https://d1-0211.cdnvipcanais.xyz/cazetv4/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cazetv5" tvg-name="CazéTV 5" tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 5
+https://d1-0211.cdnvipcanais.xyz/cazetv5/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cazetv6" tvg-name="CazéTV 6" tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 6
+https://d1-0211.cdnvipcanais.xyz/cazetv6/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cinemax" tvg-name="Cinemax" tvg-logo="https://vipcanais.net/images/cinemax.png" group-title="Filmes e Séries",Cinemax
+https://d1-0211.cdnvipcanais.xyz/cinemax/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="cnnbrasil" tvg-name="CNN Brasil" tvg-logo="https://vipcanais.net/images/cnnbrasil.png" group-title="Notícias",CNN Brasil
+https://d1-0211.cdnvipcanais.xyz/cnnbrasil/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="combate" tvg-name="Combate" tvg-logo="https://vipcanais.net/images/combate.png" group-title="Esportes",Combate
+https://d1-0211.cdnvipcanais.xyz/combate/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="dazn" tvg-name="DAZN" tvg-logo="https://vipcanais.net/images/dazn.png" group-title="Esportes",DAZN
+https://d1-0211.cdnvipcanais.xyz/dazn/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="discoverychannel" tvg-name="Discovery Channel" tvg-logo="https://vipcanais.net/images/discoverychannel.png" group-title="Variedades",Discovery Channel
+https://d1-0211.cdnvipcanais.xyz/discoverychannel/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="discoveryhh" tvg-name="Discovery H&H" tvg-logo="https://vipcanais.net/images/discoveryhh.png" group-title="Variedades",Discovery H&H
+https://d1-0211.cdnvipcanais.xyz/discoveryhh/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="discoveryid" tvg-name="ID: Investigação Discovery" tvg-logo="https://vipcanais.net/images/discoveryid.png" group-title="Variedades",ID: Investigação Discovery
+https://d1-0211.cdnvipcanais.xyz/discoveryid/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="discoverykids" tvg-name="Discovery Kids" tvg-logo="https://vipcanais.net/images/discoverykids.png" group-title="Infantis",Discovery Kids
+https://d1-0211.cdnvipcanais.xyz/discoverykids/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="discoveryscience" tvg-name="Discovery Science" tvg-logo="https://vipcanais.net/images/discoveryscience.png" group-title="Variedades",Discovery Science
+https://d1-0211.cdnvipcanais.xyz/discoveryscience/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="discoverytheater" tvg-name="Discovery Theater" tvg-logo="https://vipcanais.net/images/discoverytheater.png" group-title="Variedades",Discovery Theater
+https://d1-0211.cdnvipcanais.xyz/discoverytheater/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="discoveryturbo" tvg-name="Discovery Turbo" tvg-logo="https://vipcanais.net/images/discoveryturbo.png" group-title="Variedades",Discovery Turbo
+https://d1-0211.cdnvipcanais.xyz/discoveryturbo/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="discoveryworld" tvg-name="Discovery World" tvg-logo="https://vipcanais.net/images/discoveryworld.png" group-title="Variedades",Discovery World
+https://d1-0211.cdnvipcanais.xyz/discoveryworld/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="disneyplus" tvg-name="Disney +" tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney +
+https://d1-0211.cdnvipcanais.xyz/disneyplus/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="disneyplus02" tvg-name="Disney + 02" tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 02
+https://d1-0211.cdnvipcanais.xyz/disneyplus02/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="disneyplus03" tvg-name="Disney + 03" tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 03
+https://d1-0211.cdnvipcanais.xyz/disneyplus03/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="disneyplus04" tvg-name="Disney + 04" tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 04
+https://d1-0211.cdnvipcanais.xyz/disneyplus04/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="disneyplus05" tvg-name="Disney + 05" tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 05
+https://d1-0211.cdnvipcanais.xyz/disneyplus05/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="disneyplus06" tvg-name="Disney + 06" tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 06
+https://d1-0211.cdnvipcanais.xyz/disneyplus06/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="disneyplus07" tvg-name="Disney + 07" tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 07
+https://d1-0211.cdnvipcanais.xyz/disneyplus07/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="disneyplus08" tvg-name="Disney + 08" tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 08
+https://d1-0211.cdnvipcanais.xyz/disneyplus08/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="disneyplus09" tvg-name="Disney + 09" tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 09
+https://d1-0211.cdnvipcanais.xyz/disneyplus09/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="espn" tvg-name="ESPN" tvg-logo="https://vipcanais.net/images/espn.png" group-title="Esportes",ESPN
+https://d1-0211.cdnvipcanais.xyz/espn/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="espn2" tvg-name="ESPN 2" tvg-logo="https://vipcanais.net/images/espn.png" group-title="Esportes",ESPN 2
+https://d1-0211.cdnvipcanais.xyz/espn2/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="espn3" tvg-name="ESPN 3" tvg-logo="https://vipcanais.net/images/espn.png" group-title="Esportes",ESPN 3
+https://d1-0211.cdnvipcanais.xyz/espn3/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="espn4" tvg-name="ESPN 4" tvg-logo="https://vipcanais.net/images/espn.png" group-title="Esportes",ESPN 4
+https://d1-0211.cdnvipcanais.xyz/espn4/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="espn5" tvg-name="ESPN 5" tvg-logo="https://vipcanais.net/images/espn.png" group-title="Esportes",ESPN 5
+https://d1-0211.cdnvipcanais.xyz/espn5/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="espn6" tvg-name="ESPN 6" tvg-logo="https://vipcanais.net/images/espn.png" group-title="Esportes",ESPN 6
+https://d1-0211.cdnvipcanais.xyz/espn6/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="fishtv" tvg-name="Fish TV" tvg-logo="https://vipcanais.net/images/fishtv.png" group-title="Variedades",Fish TV
+https://d1-0211.cdnvipcanais.xyz/fishtv/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="foodnetwork" tvg-name="Food Network" tvg-logo="https://vipcanais.net/images/foodnetwork.png" group-title="Variedades",Food Network
+https://d1-0211.cdnvipcanais.xyz/foodnetwork/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="getv" tvg-name="GE TV" tvg-logo="https://vipcanais.net/images/getv.png" group-title="Esportes",GE TV
+https://d1-0211.cdnvipcanais.xyz/getv/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="gloob" tvg-name="Gloob" tvg-logo="https://vipcanais.net/images/gloob.png" group-title="Infantis",Gloob
+https://d1-0211.cdnvipcanais.xyz/gloob/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="gloobinho" tvg-name="Gloobinho" tvg-logo="https://vipcanais.net/images/gloobinho.png" group-title="Infantis",Gloobinho
+https://d1-0211.cdnvipcanais.xyz/gloobinho/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="globodf" tvg-name="Globo DF" tvg-logo="https://vipcanais.net/images/globo.webp" group-title="Abertos",Globo DF
+https://d1-0211.cdnvipcanais.xyz/globodf/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="globomg" tvg-name="Globo MG" tvg-logo="https://vipcanais.net/images/globo.webp" group-title="Abertos",Globo MG
+https://d1-0211.cdnvipcanais.xyz/globomg/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="globonews" tvg-name="Globo News" tvg-logo="https://vipcanais.net/images/globonews.png" group-title="Notícias",Globo News
+https://d1-0211.cdnvipcanais.xyz/globonews/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="globoplaynovelas" tvg-name="Globoplay Novelas" tvg-logo="https://vipcanais.net/images/globoplaynovelas.png" group-title="Filmes e Séries",Globoplay Novelas
+https://d1-0211.cdnvipcanais.xyz/globoplaynovelas/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="globorj" tvg-name="Globo RJ" tvg-logo="https://vipcanais.net/images/globo.webp" group-title="Abertos",Globo RJ
+https://d1-0211.cdnvipcanais.xyz/globorj/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="globors" tvg-name="Globo RS" tvg-logo="https://vipcanais.net/images/globo.webp" group-title="Abertos",Globo RS
+https://d1-0211.cdnvipcanais.xyz/globors/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="globosp" tvg-name="Globo SP" tvg-logo="https://vipcanais.net/images/globo.webp" group-title="Abertos",Globo SP
+https://d1-0211.cdnvipcanais.xyz/globosp/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="gnt" tvg-name="GNT" tvg-logo="https://vipcanais.net/images/gnt.png" group-title="Variedades",GNT
+https://d1-0211.cdnvipcanais.xyz/gnt/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="hbo" tvg-name="HBO" tvg-logo="https://vipcanais.net/images/hbo.png" group-title="Filmes e Séries",HBO
+https://d1-0211.cdnvipcanais.xyz/hbo/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="hbo2" tvg-name="HBO 2" tvg-logo="https://vipcanais.net/images/hbo2.png" group-title="Filmes e Séries",HBO 2
+https://d1-0211.cdnvipcanais.xyz/hbo2/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="hbofamily" tvg-name="HBO Family" tvg-logo="https://vipcanais.net/images/hbofamily.png" group-title="Filmes e Séries",HBO Family
+https://d1-0211.cdnvipcanais.xyz/hbofamily/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="hbomundi" tvg-name="HBO Mundi" tvg-logo="https://vipcanais.net/images/hbomundi.png" group-title="Filmes e Séries",HBO Mundi
+https://d1-0211.cdnvipcanais.xyz/hbomundi/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="hboplus" tvg-name="HBO Plus" tvg-logo="https://vipcanais.net/images/hboplus.png" group-title="Filmes e Séries",HBO Plus
+https://d1-0211.cdnvipcanais.xyz/hboplus/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="hbopop" tvg-name="HBO Pop" tvg-logo="https://vipcanais.net/images/hbopop.png" group-title="Filmes e Séries",HBO Pop
+https://d1-0211.cdnvipcanais.xyz/hbopop/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="hbosignature" tvg-name="HBO Signature" tvg-logo="https://vipcanais.net/images/hbosignature.png" group-title="Filmes e Séries",HBO Signature
+https://d1-0211.cdnvipcanais.xyz/hbosignature/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="hboxtreme" tvg-name="HBO Xtreme" tvg-logo="https://vipcanais.net/images/hboxtreme.png" group-title="Filmes e Séries",HBO Xtreme
+https://d1-0211.cdnvipcanais.xyz/hboxtreme/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="history" tvg-name="History" tvg-logo="https://vipcanais.net/images/history.png" group-title="Variedades",History
+https://d1-0211.cdnvipcanais.xyz/history/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="history2" tvg-name="History 2" tvg-logo="https://vipcanais.net/images/history2.png" group-title="Variedades",History 2
+https://d1-0211.cdnvipcanais.xyz/history2/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="jovempannews" tvg-name="Jovem Pan News" tvg-logo="https://vipcanais.net/images/jovempannews.png" group-title="Notícias",Jovem Pan News
+https://d1-0211.cdnvipcanais.xyz/jovempannews/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="max" tvg-name="Max" tvg-logo="https://vipcanais.net/images/max.png" group-title="Esportes",Max
+https://d1-0211.cdnvipcanais.xyz/max/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="max02" tvg-name="Max 02" tvg-logo="https://vipcanais.net/images/max.png" group-title="Esportes",Max 02
+https://d1-0211.cdnvipcanais.xyz/max02/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="max03" tvg-name="Max 03" tvg-logo="https://vipcanais.net/images/max.png" group-title="Esportes",Max 03
+https://d1-0211.cdnvipcanais.xyz/max03/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="max04" tvg-name="Max 04" tvg-logo="https://vipcanais.net/images/max.png" group-title="Esportes",Max 04
+https://d1-0211.cdnvipcanais.xyz/max04/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="max05" tvg-name="Max 05" tvg-logo="https://vipcanais.net/images/max.png" group-title="Esportes",Max 05
+https://d1-0211.cdnvipcanais.xyz/max05/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="max06" tvg-name="Max 06" tvg-logo="https://vipcanais.net/images/max.png" group-title="Esportes",Max 06
+https://d1-0211.cdnvipcanais.xyz/max06/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="megapix" tvg-name="Megapix" tvg-logo="https://vipcanais.net/images/megapix.png" group-title="Filmes e Séries",Megapix
+https://d1-0211.cdnvipcanais.xyz/megapix/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="multishow" tvg-name="Multishow" tvg-logo="https://vipcanais.net/images/multishow.png" group-title="Variedades",Multishow
+https://d1-0211.cdnvipcanais.xyz/multishow/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="nbaleaguepass" tvg-name="NBA League Pass" tvg-logo="https://vipcanais.net/images/nbaleaguepass.png" group-title="Esportes",NBA League Pass
+https://d1-0211.cdnvipcanais.xyz/nbaleaguepass/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="novotempo" tvg-name="Novo Tempo" tvg-logo="https://vipcanais.net/images/novotempo.png" group-title="Religiosos",Novo Tempo
+https://d1-0211.cdnvipcanais.xyz/novotempo/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="nsports" tvg-name="N Sports" tvg-logo="https://vipcanais.net/images/nsports.png" group-title="Esportes",N Sports
+https://d1-0211.cdnvipcanais.xyz/nsports/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="paieterno" tvg-name="Pai Eterno" tvg-logo="https://vipcanais.net/images/paieterno.png" group-title="Religiosos",Pai Eterno
+https://d1-0211.cdnvipcanais.xyz/paieterno/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="paramountplus" tvg-name="Paramount+" tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+
+https://d1-0211.cdnvipcanais.xyz/paramountplus/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="paramountplus02" tvg-name="Paramount+ 02" tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 02
+https://d1-0211.cdnvipcanais.xyz/paramountplus02/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="paramountplus03" tvg-name="Paramount+ 03" tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 03
+https://d1-0211.cdnvipcanais.xyz/paramountplus03/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="paramountplus04" tvg-name="Paramount+ 04" tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 04
+https://d1-0211.cdnvipcanais.xyz/paramountplus04/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="paramountplus05" tvg-name="Paramount+ 05" tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 05
+https://d1-0211.cdnvipcanais.xyz/paramountplus05/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="paramountplus06" tvg-name="Paramount+ 06" tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 06
+https://d1-0211.cdnvipcanais.xyz/paramountplus06/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="paramountplus07" tvg-name="Paramount+ 07" tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 07
+https://d1-0211.cdnvipcanais.xyz/paramountplus07/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="premiereclubes" tvg-name="Premiere Clubes" tvg-logo="https://vipcanais.net/images/premiere.png" group-title="Esportes",Premiere Clubes
+https://d1-0211.cdnvipcanais.xyz/premiereclubes/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="premiere2" tvg-name="Premiere 2" tvg-logo="https://vipcanais.net/images/premiere2.png" group-title="Esportes",Premiere 2
+https://d1-0211.cdnvipcanais.xyz/premiere2/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="premiere3" tvg-name="Premiere 3" tvg-logo="https://vipcanais.net/images/premiere.png" group-title="Esportes",Premiere 3
+https://d1-0211.cdnvipcanais.xyz/premiere3/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="premiere4" tvg-name="Premiere 4" tvg-logo="https://vipcanais.net/images/premiere.png" group-title="Esportes",Premiere 4
+https://d1-0211.cdnvipcanais.xyz/premiere4/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="premiere5" tvg-name="Premiere 5" tvg-logo="https://vipcanais.net/images/premiere.png" group-title="Esportes",Premiere 5
+https://d1-0211.cdnvipcanais.xyz/premiere5/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="premiere6" tvg-name="Premiere 6" tvg-logo="https://vipcanais.net/images/premiere.png" group-title="Esportes",Premiere 6
+https://d1-0211.cdnvipcanais.xyz/premiere6/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="premiere7" tvg-name="Premiere 7" tvg-logo="https://vipcanais.net/images/premiere.png" group-title="Esportes",Premiere 7
+https://d1-0211.cdnvipcanais.xyz/premiere7/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="premiere8" tvg-name="Premiere 8" tvg-logo="https://vipcanais.net/images/premiere.png" group-title="Esportes",Premiere 8
+https://d1-0211.cdnvipcanais.xyz/premiere8/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="recorddf" tvg-name="Record DF" tvg-logo="https://vipcanais.net/images/record.png" group-title="Abertos",Record DF
+https://d1-0211.cdnvipcanais.xyz/recorddf/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="recordmg" tvg-name="Record MG" tvg-logo="https://vipcanais.net/images/record.png" group-title="Abertos",Record MG
+https://d1-0211.cdnvipcanais.xyz/recordmg/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="recordnews" tvg-name="Record News" tvg-logo="https://vipcanais.net/images/recordnews.png" group-title="Notícias",Record News
+https://d1-0211.cdnvipcanais.xyz/recordnews/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="recordrj" tvg-name="Record RJ" tvg-logo="https://vipcanais.net/images/record.png" group-title="Abertos",Record RJ
+https://d1-0211.cdnvipcanais.xyz/recordrj/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="recordsp" tvg-name="Record SP" tvg-logo="https://vipcanais.net/images/record.png" group-title="Abertos",Record SP
+https://d1-0211.cdnvipcanais.xyz/recordsp/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="recordes" tvg-name="Record ES" tvg-logo="https://vipcanais.net/images/record.png" group-title="Abertos",Record ES
+https://d1-0211.cdnvipcanais.xyz/recordes/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="redegospel" tvg-name="Rede Gospel" tvg-logo="https://vipcanais.net/images/redegospel.png" group-title="Religiosos",Rede Gospel
+https://d1-0211.cdnvipcanais.xyz/redegospel/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="redetv" tvg-name="RedeTV!" tvg-logo="https://vipcanais.net/images/redetv.png" group-title="Abertos",RedeTV!
+https://d1-0211.cdnvipcanais.xyz/redetv/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="redevida" tvg-name="Rede Vida" tvg-logo="https://vipcanais.net/images/redevida.png" group-title="Religiosos",Rede Vida
+https://d1-0211.cdnvipcanais.xyz/redevida/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sbtsp" tvg-name="SBT SP" tvg-logo="https://vipcanais.net/images/sbtsp.png" group-title="Abertos",SBT SP
+https://d1-0211.cdnvipcanais.xyz/sbtsp/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sonychannel" tvg-name="Sony Channel" tvg-logo="https://vipcanais.net/images/sonychannel.png" group-title="Filmes e Séries",Sony Channel
+https://d1-0211.cdnvipcanais.xyz/sonychannel/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sonymovies" tvg-name="Sony Movies" tvg-logo="https://vipcanais.net/images/sonymovies.png" group-title="Filmes e Séries",Sony Movies
+https://d1-0211.cdnvipcanais.xyz/sonymovies/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="space" tvg-name="Space" tvg-logo="https://vipcanais.net/images/space.png" group-title="Filmes e Séries",Space
+https://d1-0211.cdnvipcanais.xyz/space/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sportynet" tvg-name="SportyNet" tvg-logo="https://vipcanais.net/images/sportynet.png" group-title="Esportes",SportyNet
+https://d1-0211.cdnvipcanais.xyz/sportynet/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sportynet1" tvg-name="SportyNet +1" tvg-logo="https://vipcanais.net/images/sportynet.png" group-title="Esportes",SportyNet +1
+https://d1-0211.cdnvipcanais.xyz/sportynet1/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sportynet2" tvg-name="SportyNet +2" tvg-logo="https://vipcanais.net/images/sportynet.png" group-title="Esportes",SportyNet +2
+https://d1-0211.cdnvipcanais.xyz/sportynet2/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sportynet3" tvg-name="SportyNet +3" tvg-logo="https://vipcanais.net/images/sportynet.png" group-title="Esportes",SportyNet +3
+https://d1-0211.cdnvipcanais.xyz/sportynet3/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sportv" tvg-name="Sportv" tvg-logo="https://vipcanais.net/images/sportv.png" group-title="Esportes",Sportv
+https://d1-0211.cdnvipcanais.xyz/sportv/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sportv2" tvg-name="Sportv 2" tvg-logo="https://vipcanais.net/images/sportv2.png" group-title="Esportes",Sportv 2
+https://d1-0211.cdnvipcanais.xyz/sportv2/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="sportv3" tvg-name="Sportv 3" tvg-logo="https://vipcanais.net/images/sportv3.png" group-title="Esportes",Sportv 3
+https://d1-0211.cdnvipcanais.xyz/sportv3/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="studiouniversal" tvg-name="Studio Universal" tvg-logo="https://vipcanais.net/images/studiouniversal.png" group-title="Filmes e Séries",Studio Universal
+https://d1-0211.cdnvipcanais.xyz/studiouniversal/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tcaction" tvg-name="Telecine Action" tvg-logo="https://vipcanais.net/images/tcaction.png" group-title="Filmes e Séries",Telecine Action
+https://d1-0211.cdnvipcanais.xyz/tcaction/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tccult" tvg-name="Telecine Cult" tvg-logo="https://vipcanais.net/images/tccult.png" group-title="Filmes e Séries",Telecine Cult
+https://d1-0211.cdnvipcanais.xyz/tccult/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tcfun" tvg-name="Telecine Fun" tvg-logo="https://vipcanais.net/images/tcfun.png" group-title="Filmes e Séries",Telecine Fun
+https://d1-0211.cdnvipcanais.xyz/tcfun/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tcpipoca" tvg-name="Telecine Pipoca" tvg-logo="https://vipcanais.net/images/tcpipoca.png" group-title="Filmes e Séries",Telecine Pipoca
+https://d1-0211.cdnvipcanais.xyz/tcpipoca/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tcpremium" tvg-name="Telecine Premium" tvg-logo="https://vipcanais.net/images/tcpremium.png" group-title="Filmes e Séries",Telecine Premium
+https://d1-0211.cdnvipcanais.xyz/tcpremium/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tctouch" tvg-name="Telecine Touch" tvg-logo="https://vipcanais.net/images/tctouch.png" group-title="Filmes e Séries",Telecine Touch
+https://d1-0211.cdnvipcanais.xyz/tctouch/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tlc" tvg-name="TLC" tvg-logo="https://vipcanais.net/images/tlc.png" group-title="Filmes e Séries",TLC
+https://d1-0211.cdnvipcanais.xyz/tlc/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tnt" tvg-name="TNT" tvg-logo="https://vipcanais.net/images/tnt.png" group-title="Filmes e Séries",TNT
+https://d1-0211.cdnvipcanais.xyz/tnt/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tntnovelas" tvg-name="TNT Novelas" tvg-logo="https://vipcanais.net/images/tntnovelas.png" group-title="Filmes e Séries",TNT Novelas
+https://d1-0211.cdnvipcanais.xyz/tntnovelas/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tntseries" tvg-name="TNT Series" tvg-logo="https://vipcanais.net/images/tntseries.png" group-title="Filmes e Séries",TNT Series
+https://d1-0211.cdnvipcanais.xyz/tntseries/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tooncast" tvg-name="Tooncast" tvg-logo="https://vipcanais.net/images/tooncast.png" group-title="Infantis",Tooncast
+https://d1-0211.cdnvipcanais.xyz/tooncast/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tvaparecida" tvg-name="TV Aparecida" tvg-logo="https://vipcanais.net/images/tvaparecida.png" group-title="Religiosos",TV Aparecida
+https://d1-0211.cdnvipcanais.xyz/tvaparecida/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tvcultura" tvg-name="TV Cultura" tvg-logo="https://vipcanais.net/images/tvcultura.png" group-title="Abertos",TV Cultura
+https://d1-0211.cdnvipcanais.xyz/tvcultura/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tvevangelizar" tvg-name="TV Evangelizar" tvg-logo="https://vipcanais.net/images/tvevangelizar.png" group-title="Religiosos",TV Evangelizar
+https://d1-0211.cdnvipcanais.xyz/tvevangelizar/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="tvratimbum" tvg-name="TV Ra Tim Bum" tvg-logo="https://vipcanais.net/images/tvratimbum.png" group-title="Infantis",TV Ra Tim Bum
+https://d1-0211.cdnvipcanais.xyz/tvratimbum/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="universaltv" tvg-name="Universal TV" tvg-logo="https://vipcanais.net/images/universaltv.png" group-title="Filmes e Séries",Universal TV
+https://d1-0211.cdnvipcanais.xyz/universaltv/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="usa" tvg-name="USA" tvg-logo="https://vipcanais.net/images/usa.png" group-title="Filmes e Séries",USA
+https://d1-0211.cdnvipcanais.xyz/usa/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="warner" tvg-name="Warner Channel" tvg-logo="https://vipcanais.net/images/warnertv.png" group-title="Filmes e Séries",Warner Channel
+https://d1-0211.cdnvipcanais.xyz/warner/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="xsports" tvg-name="Xsports" tvg-logo="https://vipcanais.net/images/xsports.png" group-title="Esportes",Xsports
+https://d1-0211.cdnvipcanais.xyz/xsports/index.m3u8|Referer=https://vipcanais.net/&User-Agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F131.0.0.0%20Safari%2F537.36
