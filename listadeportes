@@ -63,7 +63,7 @@ https://abkv2pxaaaaaaaamms3xu2tu2eynb.ta.bia-cf.live.pv-cdn.net/gru-nitro/live/c
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://abc3orwaaaaaaaamliumq7klym4kj.ottb.live.cf.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/wwinlbo2f3/out/v1/3f77baf7841a4fdeb9001961b9541a08/cenc.mpd
-#EXTINF:-1 tvg-id="DTV1.cl" tvg-name="DTV 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Chile / DirecTV",DTV 1
+#EXTINF:-1 tvg-id="DTV1.cl" tvg-name="DTV 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="DirecTV & ESPN",DTV 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -71,7 +71,7 @@ https://abc3orwaaaaaaaamliumq7klym4kj.ottb.live.cf.ww.aiv-cdn.net/gru-nitro/live
 #EXTVLCOPT:http-referrer=https://gtdtv.gtd.cl/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/qubxnja5rl/out/v1/4ef0db80aa3341e2babb58314541f1e0/cenc.mpd?amznDtid=AOAGZA014O5RE&amznPN=xp&amznPV=ATVWebPlayerSDK-1.0.237012.0&encoding=segmentBase
-#EXTINF:-1 tvg-id="DTV2.cl" tvg-name="DTV 2" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTI4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1786838936432" group-title="Chile / DirecTV",DTV 2
+#EXTINF:-1 tvg-id="DTV2.cl" tvg-name="DTV 2" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTI4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1786838936432" group-title="DirecTV & ESPN",DTV 2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -79,7 +79,7 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/qubxnj
 #EXTVLCOPT:http-referrer=https://gtdtv.gtd.cl/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ibdim4ocsz/out/v1/15a43b4ffa404ef3ad165780bce9b0f3/cenc.mpd
-#EXTINF:-1 tvg-id="DTV3.cl" tvg-name="DTV 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREgA2Gdv1sqi6w2x9h40FEUw7tplapuNAC7BAwXCk-mg&s=10" group-title="Chile / DirecTV",DTV 3
+#EXTINF:-1 tvg-id="DTV3.cl" tvg-name="DTV 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREgA2Gdv1sqi6w2x9h40FEUw7tplapuNAC7BAwXCk-mg&s=10" group-title="DirecTV & ESPN",DTV 3
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -87,7 +87,7 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ibdim4ocsz/
 #EXTVLCOPT:http-referrer=https://gtdtv.gtd.cl/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/o2wgfzhewn/out/v1/60dfd7f154e34d398b864bdde02918a8/cenc.mpd
-#EXTINF:-1 tvg-id="ESPNCL1.cl" tvg-name="ESPNCL 1" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/21/CH_LOGO/800/542/0/0/25899985073189.png" group-title="Chile / DirecTV",ESPNCL 1
+#EXTINF:-1 tvg-id="ESPNCL1.cl" tvg-name="ESPNCL 1" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/21/CH_LOGO/800/542/0/0/25899985073189.png" group-title="DirecTV & ESPN",ESPNCL 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -95,146 +95,35 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/o2wgfzhewn/
 #EXTVLCOPT:http-referrer=https://gtdtv.gtd.cl/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://a19095b072504a86808dd0be541a700f.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1104/1104_ESPN_ARGENTINA_HD_DASH/manifest.mpd
-#EXTINF:-1 tvg-id="ESPNCL2.cl" tvg-name="ESPNCL 2 (VPN CL)" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/84/CH_LOGO/800/542/0/0/32397574073429.png" group-title="Chile / DirecTV",ESPNCL 2 (VPN CL)
+#EXTINF:-1 tvg-id="ESPN1.mx" tvg-name="ESPN 1 MX" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/fysmne1660760631.png" group-title="DirecTV & ESPN",ESPN 1 MX
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=75ee60f3e982491da2d7f14f5ed32522:d9322d1c57305ea1360cfbc131adcd04,bf30ac2fb9ac4167bf028a8bc38b5104:411c192f1b1fea9973c6ed58125e8ea6
-#EXTVLCOPT:http-referrer=https://gtdtv.gtd.cl/
+#KODIPROP:inputstream.adaptive.license_key=8d1be59dc758ccbab3b567343d5d2915:4744fd0e2fb5aaae961f468925ac2b73
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://tv-mgmt.gtd.cl/bpk-tv/ESPN2/default/index.mpd
-#EXTINF:-1 tvg-id="ESPNCL3.cl" tvg-name="ESPNCL 3 (VPN CL)" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/85/CH_LOGO/800/542/0/0/85904894074972.png" group-title="Chile / DirecTV",ESPNCL 3 (VPN CL)
+https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Content/DASH/Live/channel(espn)/variant.mpd
+#EXTINF:-1 tvg-id="ESPN2.mx" tvg-name="ESPN 2 MX" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/f6gq9s1660760610.png" group-title="DirecTV & ESPN",ESPN 2 MX
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=440f79217c30471180306530174d31f6:b3ad42bd0a38e31babd15dcf4f4f799f,5db483a21c7842f6b489e396a490b359:ec190805ded437c78b3946660281b1ba
-#EXTVLCOPT:http-referrer=https://gtdtv.gtd.cl/
+#KODIPROP:inputstream.adaptive.license_key=ae99daa35220336fe9460b9060fa65a9:ac284e8e24296f30496d1f39a7138205
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://tv-mgmt.gtd.cl/bpk-tv/ESPN3/default/index.mpd
-#EXTINF:-1 tvg-id="ESPNCL4.cl" tvg-name="ESPNCL 4 (VPN CL)" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/83/CH_LOGO/800/542/0/0/16514023071132.png" group-title="Chile / DirecTV",ESPNCL 4 (VPN CL)
+https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Content/DASH/Live/channel(espn_2)/variant.mpd
+#EXTINF:-1 tvg-id="ESPN3.mx" tvg-name="ESPN 3 MX" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-espn-3-939.png" group-title="DirecTV & ESPN",ESPN 3 MX
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5b574cb353314ed9b5ae05b424bf5b92:bc569cb98b04b341f516a72afab82872,831f396357d44892be71b347a3ad419b:7e71dd8e32c62ba54ebce283aa28eb14
-#EXTVLCOPT:http-referrer=https://gtdtv.gtd.cl/
+#KODIPROP:inputstream.adaptive.license_key=430f38110162f19a042b4dcdc2005140:50541179fbd5750aea8767cb6e6b3a7b
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://tv-mgmt.gtd.cl/bpk-tv/ESPNPLUSHD/default/index.mpd
-#EXTINF:-1 tvg-id="ESPNCL5.cl" tvg-name="ESPNCL 5 (VPN CL)" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/espn5.png?raw=true" group-title="Chile / DirecTV",ESPNCL 5 (VPN CL)
+https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Content/DASH/Live/channel(espn_3)/variant.mpd
+#EXTINF:-1 tvg-id="ESPN4.mx" tvg-name="ESPN 4 MX" tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/638e5a9e8791b76f7444f0bf_espn4.jpg" group-title="DirecTV & ESPN",ESPN 4 MX
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=259a071669ed4602b3d235046609d008:c40e9347ddb212bc32c9c6b92910b18e,8a2bd7776a9d43b893bc9bbb213c04e0:b2d671f59dccb173d58b3c32044f7c1f
-#EXTVLCOPT:http-referrer=https://gtdtv.gtd.cl/
+#KODIPROP:inputstream.adaptive.license_key=ef0779dad62e7a021ac8b82a5a8dd329:e18c7892858eb04bf8d2dcf4f057dd77
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://tv-mgmt.gtd.cl/bpk-tv/FOXSP/default/index.mpd
-#EXTINF:-1 tvg-id="ESPNCL6.cl" tvg-name="ESPNCL 6 (VPN CL)" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/espn6.png?raw=true" group-title="Chile / DirecTV",ESPNCL 6 (VPN CL)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1881d8aff29f415b9f14ab388957769d:4ca712571044a1a6812754e513e9a08b,fc85a9653c10470f8193c030e1718502:9d97cc153c0ae1eea1729610c0edd104
-#EXTVLCOPT:http-referrer=https://gtdtv.gtd.cl/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://tv-mgmt.gtd.cl/bpk-tv/FOXSP3/default/index.mpd
-#EXTINF:-1 tvg-id="ESPNAR1.ar" tvg-name="ESPNAR 1 (VPN AR/PY)" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/21/CH_LOGO/800/542/0/0/25899985073189.png" group-title="Argentina",ESPNAR 1 (VPN AR/PY)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d079ffa3757e8335611fc48be6ba47ff:05059d1cb21b6708a55e9c26fb38e2f3
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.py
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c3eds/ESPN2HD/SA_Live_dash_enc/ESPN2HD.mpd
-#EXTINF:-1 tvg-id="ESPNAR2.ar" tvg-name="ESPNAR 2 (VPN AR)" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/84/CH_LOGO/800/542/0/0/32397574073429.png" group-title="Argentina",ESPNAR 2 (VPN AR)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e6eab53cf8ea962b999c59c298596a65:10c103ae76f99620d66fa75f2c03302a
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.ar/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.ar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c6eds/ESPN2_Arg/SA_Live_dash_enc/ESPN2_Arg.mpd
-#EXTINF:-1 tvg-id="ESPNAR3.ar" tvg-name="ESPNAR 3 (VPN AR/PY)" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/85/CH_LOGO/800/542/0/0/85904894074972.png" group-title="Argentina",ESPNAR 3 (VPN AR/PY)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=deeed0f44c6b45e064f4d5064486e821:bf89ceeb93564ddc603ba6afd8c9266a
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.py
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c3eds/ESPN3/SA_Live_dash_enc/ESPN3.mpd
-#EXTINF:-1 tvg-id="ESPNAR4.ar" tvg-name="ESPNAR 4 (VPN AR/PY)" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/83/CH_LOGO/800/542/0/0/16514023071132.png" group-title="Argentina",ESPNAR 4 (VPN AR/PY)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d02981e6faeacef49c90fdb053ab641d:645e13624e933841b1ea35cda1b55bd1
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.py
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c3eds/ESPNHD/SA_Live_dash_enc/ESPNHD.mpd
-#EXTINF:-1 tvg-id="FoxSports1.ar" tvg-name="FOX SPORTS AR (VPN AR/PY)" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxsports.png?raw=true" group-title="Argentina",FOX SPORTS AR (VPN AR/PY)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=37730b00a5f92084c47a8129e84559f3:a2e20a45a057ff4e7c0bc2ad49e6f3e5
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.py
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c3eds/FoxSports/SA_Live_dash_enc/FoxSports.mpd
-#EXTINF:-1 tvg-id="FoxSports2.ar" tvg-name="FOX SPORTS 2 AR (VPN AR/PY)" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxsports2.png?raw=true" group-title="Argentina",FOX SPORTS 2 AR (VPN AR/PY)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1b0ab680ef94a1842185fa78a830cbd7:23129ab5572aeda7607c920655c0dbea
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.py
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c3eds/FoxSports2HD/SA_Live_dash_enc/FoxSports2HD.mpd
-#EXTINF:-1 tvg-id="FoxSports3.ar" tvg-name="FOX SPORTS 3 AR (VPN AR/PY)" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxsports3.png?raw=true" group-title="Argentina",FOX SPORTS 3 AR (VPN AR/PY)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4629bd0ae30c0e72af111fb948fada1c:7864154c679e769e7f164ba083c8fad3
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.py
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c3eds/FoxSports3HD/SA_Live_dash_enc/FoxSports3HD.mpd
-#EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-name="ESPN PREMIUM (VPN AR/PY)" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/espnpr.png?raw=true" group-title="Argentina",ESPN PREMIUM (VPN AR/PY)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c502892e037a9f34827147b2b24e42cf:2531bd34bec6c0e8fa4e07aedb261ade,eea6a38c1c4930c1abd4b0568a2e38f6:f8ac64038d02eb4c7ad71f232d05acfb
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.py
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd
-#EXTINF:-1 tvg-id="TNTSports.ar" tvg-name="TNT SPORTS (VPN AR/PY)" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/tntsports.png?raw=true" group-title="Argentina",TNT SPORTS (VPN AR/PY)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9fb56301bc7687baf0b1a61def9a007a:947d2294ba67256827e8e97f267e71e0
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.py
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc/TNT_Sports_HD.mpd
-#EXTINF:-1 tvg-id="TyCSports.ar" tvg-name="TYC SPORTS (VPN AR/PY)" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/tycspots.png?raw=true" group-title="Argentina",TYC SPORTS (VPN AR/PY)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b1e6825350fa1bc0032f8f36287e006:11fc540a4539d18f91cd403a5ed42284
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.py/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.py
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c7eds/TyCSport/SA_Live_dash_enc/TyCSport.mpd
-#EXTINF:-1 tvg-id="DSports1.ar" tvg-name="DIRETV AR (VPN AR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/DirecTV_Sports_Latin_America_%282018%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Argentina",DIRETV AR (VPN AR)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=86d19904429f78baf98cf1fd481c430e:5229197732a9a3e109264b272bd782f2
-#EXTVLCOPT:http-referrer=https://portal.app.flow.com.ar/
-#EXTVLCOPT:http-origin=https://portal.app.flow.com.ar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDE5MTkzIiwic2lwIjoiNDUuMjM0LjM0LjE2MyIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9BcmlyYW5nL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiIwM2RlZmQxZDIwODEyMTk1Iiwic2Vzc2lvbl9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjLTE3OTYyNDYzOTMtNTE4IiwiY2xpZW50X2lkIjoiZmxvdzo0MTk5MDc3LS1mbG93OjQxOTkwNzc6UCIsImRldmljZV9pZCI6IjE1ZjQ0NWU2MjAxNzAyNmVhZmJjZTc5NTBlMjg2OGRjIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzUxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.RBue2ly_9oXXEviRq7I37Or_Dr9kGAKFEL2zXwWYY2YNVwvQ8nVoZxaLniPaJnFmPwmXssmTYSqWIPTaI8fmFw==/live/c3eds/DSports_1/SA_Live_dash_enc/DSports_1.mpd
-#EXTINF:-1 tvg-id="FoxSports1.mx" tvg-name="FOX SPORTS MX" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxsportsmx.png?raw=true" group-title="México & USA",FOX SPORTS MX
+https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Content/DASH/Live/channel(espn_extra)/variant.mpd
+#EXTINF:-1 tvg-id="FoxSports1.mx" tvg-name="FOX SPORTS MX" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxsportsmx.png?raw=true" group-title="Fox Sports & Claro",FOX SPORTS MX
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -242,7 +131,7 @@ https://edge-live21-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.ey
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://ottb.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd
-#EXTINF:-1 tvg-id="FoxSports2.mx" tvg-name="FOX SPORTS 2 MX" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxsports2mx.png?raw=true" group-title="México & USA",FOX SPORTS 2 MX
+#EXTINF:-1 tvg-id="FoxSports2.mx" tvg-name="FOX SPORTS 2 MX" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxsports2mx.png?raw=true" group-title="Fox Sports & Claro",FOX SPORTS 2 MX
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -250,7 +139,7 @@ https://ottb.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/oboxe53wyo/out/v1
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://ottb.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
-#EXTINF:-1 tvg-id="FoxSports3.mx" tvg-name="FOX SPORTS 3 MX" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxsports3mx.png?raw=true" group-title="México & USA",FOX SPORTS 3 MX
+#EXTINF:-1 tvg-id="FoxSports3.mx" tvg-name="FOX SPORTS 3 MX" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxsports3mx.png?raw=true" group-title="Fox Sports & Claro",FOX SPORTS 3 MX
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -258,7 +147,7 @@ https://ottb.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/tepjqej1ys/out/v1
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://ottb.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd
-#EXTINF:-1 tvg-id="FoxSportsPremium.mx" tvg-name="FOX SPORTS PREMIUM MX" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxpr.png?raw=true" group-title="México & USA",FOX SPORTS PREMIUM MX
+#EXTINF:-1 tvg-id="FoxSportsPremium.mx" tvg-name="FOX SPORTS PREMIUM MX" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/foxpr.png?raw=true" group-title="Fox Sports & Claro",FOX SPORTS PREMIUM MX
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -266,35 +155,7 @@ https://ottb.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wybgz0orr8/out/v1
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://ottb.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
-#EXTINF:-1 tvg-id="ESPN1.mx" tvg-name="ESPN 1 MX" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/fysmne1660760631.png" group-title="México & USA",ESPN 1 MX
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8d1be59dc758ccbab3b567343d5d2915:4744fd0e2fb5aaae961f468925ac2b73
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Content/DASH/Live/channel(espn)/variant.mpd
-#EXTINF:-1 tvg-id="ESPN2.mx" tvg-name="ESPN 2 MX" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/f6gq9s1660760610.png" group-title="México & USA",ESPN 2 MX
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae99daa35220336fe9460b9060fa65a9:ac284e8e24296f30496d1f39a7138205
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Content/DASH/Live/channel(espn_2)/variant.mpd
-#EXTINF:-1 tvg-id="ESPN3.mx" tvg-name="ESPN 3 MX" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-espn-3-939.png" group-title="México & USA",ESPN 3 MX
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=430f38110162f19a042b4dcdc2005140:50541179fbd5750aea8767cb6e6b3a7b
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Content/DASH/Live/channel(espn_3)/variant.mpd
-#EXTINF:-1 tvg-id="ESPN4.mx" tvg-name="ESPN 4 MX" tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/638e5a9e8791b76f7444f0bf_espn4.jpg" group-title="México & USA",ESPN 4 MX
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ef0779dad62e7a021ac8b82a5a8dd329:e18c7892858eb04bf8d2dcf4f057dd77
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Content/DASH/Live/channel(espn_extra)/variant.mpd
-#EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="CLARO SPORTS" tvg-logo="https://yt3.googleusercontent.com/h88IKJCItR4KafxYzqfMphDkLzXdREH24qDrW-CzFMedCCjBl4D2baR3xWF48tOkNltM6MM9hA=s900-c-k-c0x00ffffff-no-rj" group-title="México & USA",CLARO SPORTS
+#EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="CLARO SPORTS" tvg-logo="https://yt3.googleusercontent.com/h88IKJCItR4KafxYzqfMphDkLzXdREH24qDrW-CzFMedCCjBl4D2baR3xWF48tOkNltM6MM9hA=s900-c-k-c0x00ffffff-no-rj" group-title="Fox Sports & Claro",CLARO SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -302,109 +163,7 @@ https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Cont
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://broad-pond-27fe.kartinadaren.workers.dev/https://dish.akamaized.net/Content/DASH/Live/channel(clarosports)/variant.mpd
-#EXTINF:-1 tvg-id="TUDN.mx" tvg-name="TUDN (VPN MX/US)" tvg-logo="https://github.com/teleclubxyz/teleclub/blob/main/tudn.png?raw=true" group-title="México & USA",TUDN (VPN MX/US)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411
-#EXTVLCOPT:http-referrer=https://www.primevideo.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/26hxutyti4/out/v1/c7064d5b251a4564b53e0854426b9c8f/cenc.mpd
-#EXTINF:-1 tvg-id="Canal5.mx" tvg-name="CANAL 5 (VPN MX)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Canal_5_2016.svg/500px-Canal_5_2016.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="México & USA",CANAL 5 (VPN MX)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4
-#EXTVLCOPT:http-referrer=https://www.primevideo.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd
-#EXTINF:-1 tvg-id="Azteca7.mx" tvg-name="AZTECA 7 (VPN MX)" tvg-logo="https://cdn.mitvstatic.com/channels/mx_azteca-7_m.png" group-title="México & USA",AZTECA 7 (VPN MX)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9850bd2ac5d9089ce920ca127e67aa57:8561d5b02983577886cf1f40aed3a8fe
-#EXTVLCOPT:http-referrer=https://www.primevideo.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ep2x5rkrf5/out/v1/4e18b1b6cb5a48e19b5062e782008c4e/cenc.mpd
-#EXTINF:-1 tvg-id="Universo.us" tvg-name="UNIVERSO" tvg-logo="https://i.ibb.co/2SYRLkw/nbc-universo.png" group-title="México & USA",UNIVERSO
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=96b67fa09140329a89b7a1ead134eda3:c618d32c56cdc6cad8330eb98507ca3f
-#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(universo-east)/master.mpd
-#EXTINF:-1 tvg-id="Telemundo.us" tvg-name="TELEMUNDO" tvg-logo="https://i.ibb.co/8d3prMM/telemundo.png" group-title="México & USA",TELEMUNDO
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=739cd40be1473c09ae918d89d2132200:16220f085ba18266a0db6542a9512c70
-#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(KVDA)/master.mpd
-#EXTINF:-1 tvg-id="TelemundoDeportes.us" tvg-name="TELEMUNDO DEPORTES" tvg-logo="https://i.ibb.co/8d3prMM/telemundo.png" group-title="México & USA",TELEMUNDO DEPORTES
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=300b58dfdaf35e8537ce25c39e99aec7:6fc107a6f62f39da27b36ff079d7f937
-#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(telemundodeportes)/master.mpd
-#EXTINF:-1 tvg-id="PrimeraFederacion.es" tvg-name="PRIMERA FEDERACIÓN (VPN ES)" tvg-logo="https://pbs.twimg.com/profile_images/1427680944278970369/tRwJyomh_400x400.jpg" group-title="Espanha",PRIMERA FEDERACIÓN (VPN ES)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bb8d41b18e42a805fc23dd2b81a2b0d8:602fe60b769fb79882ed03e4a9e8083b
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36&X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3ODA0MTA4MjksInN1YiI6Ii9FYmJJbWxKa0pFQ3JhTjVPS29vS1E9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc4MDQxMDgyOSwibmJmIjoxNzgwNDEwODI5LCJleHAiOjE3ODA0NTQwMjksImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI1ODU2NkI3QUVDMkRGQkIxRjM2QTYxMjA1OEFBQTYxQSIsInVpZCI6IlMrcGMwcWVRSHpkUitVa0hwL3NxUUVxWGhMTDg3akFpRXBTNWV1bDBjNFE9IiwiYWNjIjoiZFNZVVZva2hPa1NCdFR1REdVT25tQm5PM0NVaFZBOXlDNVp1djJzaTdZdz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.-tk5FYfCYqClYUKPxwngRZmaUrn8LnjlTGlsnDIVAziJav8HKdR03fQK58MzMy7PNwo3NOmBd_mwJbdFJfQoIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://requestrouter3.cdn.agiletv.net/__cl/cg:lv-r5/__c/PRIMERA_FEDERACION/__op/dash-wv/__f/manifest.mpd
-#EXTINF:-1 tvg-id="Eurosport1.es" tvg-name="EUROSPORT 1 (VPN ES)" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/ESP.png" group-title="Espanha",EUROSPORT 1 (VPN ES)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0f4751abc997473d9138d17b5944be04:a0aefedd2376a54b8b50f9b7c2d50ac7
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://cutv-wp0.cdn.telefonica.com/&User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36&X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3ODA0MTA4MjksInN1YiI6Ii9FYmJJbWxKa0pFQ3JhTjVPS29vS1E9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc4MDQxMDgyOSwibmJmIjoxNzgwNDEwODI5LCJleHAiOjE3ODA0NTQwMjksImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI1ODU2NkI3QUVDMkRGQkIxRjM2QTYxMjA1OEFBQTYxQSIsInVpZCI6IlMrcGMwcWVRSHpkUitVa0hwL3NxUUVxWGhMTDg3akFpRXBTNWV1bDBjNFE9IiwiYWNjIjoiZFNZVVZva2hPa1NCdFR1REdVT25tQm5PM0NVaFZBOXlDNVp1djJzaTdZdz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.-tk5FYfCYqClYUKPxwngRZmaUrn8LnjlTGlsnDIVAziJav8HKdR03fQK58MzMy7PNwo3NOmBd_mwJbdFJfQoIA
-#EXTVLCOPT:http-referrer=https://cutv-wp0.cdn.telefonica.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://cache2.zapitv.com/live/eds_c2/eurosport_1_hd/dash_live_ez/eurosport_1_hd.mpd
-#EXTINF:-1 tvg-id="Eurosport2.es" tvg-name="EUROSPORT 2 (VPN ES)" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/ESP2.png" group-title="Espanha",EUROSPORT 2 (VPN ES)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e369d9ab101d4b60ba13c0384f503528:041e35e31381521b3398af5c6dd99414
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://cutv-wp0.cdn.telefonica.com/&User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36&X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3ODA0MTA4MjksInN1YiI6Ii9FYmJJbWxKa0pFQ3JhTjVPS29vS1E9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc4MDQxMDgyOSwibmJmIjoxNzgwNDEwODI5LCJleHAiOjE3ODA0NTQwMjksImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI1ODU2NkI3QUVDMkRGQkIxRjM2QTYxMjA1OEFBQTYxQSIsInVpZCI6IlMrcGMwcWVRSHpkUitVa0hwL3NxUUVxWGhMTDg3akFpRXBTNWV1bDBjNFE9IiwiYWNjIjoiZFNZVVZva2hPa1NCdFR1REdVT25tQm5PM0NVaFZBOXlDNVp1djJzaTdZdz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.-tk5FYfCYqClYUKPxwngRZmaUrn8LnjlTGlsnDIVAziJav8HKdR03fQK58MzMy7PNwo3NOmBd_mwJbdFJfQoIA
-#EXTVLCOPT:http-referrer=https://cutv-wp0.cdn.telefonica.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://cache2.zapitv.com/live/eds_c2/eurosport_2_hd/dash_live_ez/eurosport_2_hd.mpd
-#EXTINF:-1 tvg-id="Teledeporte.es" tvg-name="TELEDEPORTE (VPN ES)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKMNCM0OdmXx4lGXX--6dSMcBjhOhIF7rAUOVb6LjZeQ&s" group-title="Espanha",TELEDEPORTE (VPN ES)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=44e5bf3f27004e2ba35263ad9277f2c1:96578d7c374ae808ff811c4f236d0ca9
-#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://cache2.zapitv.com/live/eds_c2/teledeporte_hd/dash_live_ez/teledeporte_hd.mpd
-#EXTINF:-1 tvg-id="OneToro.es" tvg-name="ONE TORO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlgWrkg6c1-90JqeBNbm8SAeV0_A30yUscmnc9fErVuliQTac2Xcs1tbc&s=10" group-title="Espanha",ONE TORO
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=479e04f3d12d112b5c04c9ee67e4b1e6:48a98cfdea9a952e24b949fae4f692f3
-#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://live.onetoro.transparentedge.io/onetoro/index.mpd
-#EXTINF:-1 tvg-id="Ecuavisa.ec" tvg-name="ECUAVISA (VPN EC)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0VpZUTKfzkTxXnS0DXn0mfrv64YV6Hyn3QPlTY1rOJQ&s=10" group-title="Equador & Internacional",ECUAVISA (VPN EC)
-#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://jireh-4-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8?dpssid=21d660217bd919d57843b3112d8b8e6b&sid=ba5t1l1xb21069822309682b8bfcf0bb7&ndvc=0
-#EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="TELEAMAZONAS (VPN EC)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1X480Xn6r456f4FbMYcK9KHluRSPhk-l-l1DHorVcAsGcmKUR1Sh1uBjR&s=10" group-title="Equador & Internacional",TELEAMAZONAS (VPN EC)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=92276502874723db2653c265004e5077:97c6976f712cdbe5dba474a2588f7f73
-#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://eclocallivechannelsdash.clarovideo.com/bpk-tv/TELEAMAZONASHD/dash_fk/index.mpd
-#EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="BEIN SPORTS 1" tvg-logo="https://cdn.aptoide.com/imgs/5/4/d/54dc2cd325b344bd3222fc0d73fdb899_fgraphic.png" group-title="Equador & Internacional",BEIN SPORTS 1
+#EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="BEIN SPORTS 1" tvg-logo="https://cdn.aptoide.com/imgs/5/4/d/54dc2cd325b344bd3222fc0d73fdb899_fgraphic.png" group-title="Internacional",BEIN SPORTS 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -412,7 +171,7 @@ https://eclocallivechannelsdash.clarovideo.com/bpk-tv/TELEAMAZONASHD/dash_fk/ind
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-#EXTINF:-1 tvg-id="beINSports2.qa" tvg-name="BEIN SPORTS 2" tvg-logo="https://cdn.aptoide.com/imgs/5/4/d/54dc2cd325b344bd3222fc0d73fdb899_fgraphic.png" group-title="Equador & Internacional",BEIN SPORTS 2
+#EXTINF:-1 tvg-id="beINSports2.qa" tvg-name="BEIN SPORTS 2" tvg-logo="https://cdn.aptoide.com/imgs/5/4/d/54dc2cd325b344bd3222fc0d73fdb899_fgraphic.png" group-title="Internacional",BEIN SPORTS 2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -420,7 +179,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-#EXTINF:-1 tvg-id="beINSports3.qa" tvg-name="BEIN SPORTS 3" tvg-logo="https://cdn.aptoide.com/imgs/5/4/d/54dc2cd325b344bd3222fc0d73fdb899_fgraphic.png" group-title="Equador & Internacional",BEIN SPORTS 3
+#EXTINF:-1 tvg-id="beINSports3.qa" tvg-name="BEIN SPORTS 3" tvg-logo="https://cdn.aptoide.com/imgs/5/4/d/54dc2cd325b344bd3222fc0d73fdb899_fgraphic.png" group-title="Internacional",BEIN SPORTS 3
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -428,7 +187,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="beINEspanol.us" tvg-name="BEIN ESPAÑOL" tvg-logo="https://cdn.aptoide.com/imgs/5/4/d/54dc2cd325b344bd3222fc0d73fdb899_fgraphic.png" group-title="Equador & Internacional",BEIN ESPAÑOL
+#EXTINF:-1 tvg-id="beINEspanol.us" tvg-name="BEIN ESPAÑOL" tvg-logo="https://cdn.aptoide.com/imgs/5/4/d/54dc2cd325b344bd3222fc0d73fdb899_fgraphic.png" group-title="Internacional",BEIN ESPAÑOL
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -436,3 +195,35 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="OneToro.es" tvg-name="ONE TORO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlgWrkg6c1-90JqeBNbm8SAeV0_A30yUscmnc9fErVuliQTac2Xcs1tbc&s=10" group-title="Internacional",ONE TORO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=479e04f3d12d112b5c04c9ee67e4b1e6:48a98cfdea9a952e24b949fae4f692f3
+#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+https://live.onetoro.transparentedge.io/onetoro/index.mpd
+#EXTINF:-1 tvg-id="Universo.us" tvg-name="UNIVERSO" tvg-logo="https://i.ibb.co/2SYRLkw/nbc-universo.png" group-title="Internacional",UNIVERSO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=96b67fa09140329a89b7a1ead134eda3:c618d32c56cdc6cad8330eb98507ca3f
+#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(universo-east)/master.mpd
+#EXTINF:-1 tvg-id="Telemundo.us" tvg-name="TELEMUNDO" tvg-logo="https://i.ibb.co/8d3prMM/telemundo.png" group-title="Internacional",TELEMUNDO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=739cd40be1473c09ae918d89d2132200:16220f085ba18266a0db6542a9512c70
+#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(KVDA)/master.mpd
+#EXTINF:-1 tvg-id="TelemundoDeportes.us" tvg-name="TELEMUNDO DEPORTES" tvg-logo="https://i.ibb.co/8d3prMM/telemundo.png" group-title="Internacional",TELEMUNDO DEPORTES
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=300b58dfdaf35e8537ce25c39e99aec7:6fc107a6f62f39da27b36ff079d7f937
+#EXTVLCOPT:http-referrer=https://nowtv.express.com.ar/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
+https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(telemundodeportes)/master.mpd
