@@ -1,8 +1,7 @@
 import os, re, time
-from urllib.parse import urljoin, quote, unquote
 import httpx
 from fastapi import FastAPI, Request, HTTPException, Response
-from fastapi.responses import StreamingResponse
+from fastapi.responses import RedirectResponse
 import uvicorn
 
 M3U_URL = os.getenv("M3U_URL", "https://raw.githubusercontent.com/jmsoldera/listas-m3u/refs/heads/main/vipcanais_tv_epg.m3u")
@@ -33,7 +32,8 @@ async def load_m3u():
                 cats[cname] = str(len(cats) + 1)
             meta = {"name": l.split(",")[-1].strip(), "cid": cats[cname], "logo": lg.group(1) if lg else "", "tid": ti.group(1) if ti else ""}
         elif not l.startswith("#") and meta:
-            item = {"num": sid, "name": meta["name"], "stream_type": "live", "stream_id": sid, "stream_icon": meta["logo"], "epg_channel_id": meta["tid"], "added": "1700000000", "category_id": meta["cid"], "custom_sid": "", "tv_archive": 0, "direct_source": "", "tv_archive_duration": 0, "url": l}
+            clean_url = l.split("|")[0].strip()
+            item = {"num": sid, "name": meta["name"], "stream_type": "live", "stream_id": sid, "stream_icon": meta["logo"], "epg_channel_id": meta["tid"], "added": "1700000000", "category_id": meta["cid"], "custom_sid": "", "tv_archive": 0, "direct_source": "", "tv_archive_duration": 0, "url": clean_url}
             streams.append(item)
             by_id[str(sid)] = item
             sid += 1
@@ -68,7 +68,8 @@ async def get_m3u(username: str = "", password: str = ""):
     auth(username, password)
     async with httpx.AsyncClient(follow_redirects=True, timeout=20) as client:
         r = await client.get(M3U_URL, headers={"User-Agent": UA})
-    return Response(content=r.content, media_type="audio/x-mpegurl")
+    cleaned = "\n".join(line.split("|")[0].strip() if not line.startswith("#") else line for line in r.text.splitlines())
+    return Response(content=cleaned, media_type="audio/x-mpegurl")
 
 @app.get("/xmltv.php")
 async def xmltv(username: str = "", password: str = ""):
@@ -76,31 +77,7 @@ async def xmltv(username: str = "", password: str = ""):
     await load_m3u()
     if not cache["epg"]:
         return Response(content="<tv></tv>", media_type="application/xml")
-    async with httpx.AsyncClient(follow_redirects=True, timeout=20) as client:
-        r = await client.get(cache["epg"], headers={"User-Agent": UA})
-    return Response(content=r.content, media_type="application/xml")
-
-async def proxy_hls(target_url: str, base_proxy: str):
-    async with httpx.AsyncClient(follow_redirects=True, timeout=15) as client:
-        r = await client.get(target_url, headers={"User-Agent": UA})
-        ctype = r.headers.get("content-type", "")
-        final_url = str(r.url)
-        if ".m3u8" in final_url or "mpegurl" in ctype or r.text.lstrip().startswith("#EXTM3U"):
-            out_lines = []
-            for line in r.text.splitlines():
-                s = line.strip()
-                if s and not s.startswith("#"):
-                    abs_u = urljoin(final_url, s)
-                    out_lines.append(f"{base_proxy}/seg?u={quote(abs_u, safe='')}")
-                else:
-                    out_lines.append(line)
-            return Response(content="\n".join(out_lines), media_type="application/vnd.apple.mpegurl")
-        return Response(content=r.content, media_type=ctype or "video/mp2t")
-
-@app.get("/seg")
-async def seg(u: str):
-    target = unquote(u)
-    return await proxy_hls(target, "https://vnic-arm.tail7473dc.ts.net")
+    return RedirectResponse(url=cache["epg"], status_code=302)
 
 @app.get("/live/{u}/{p}/{sid}")
 @app.get("/{u}/{p}/{sid}")
@@ -110,7 +87,7 @@ async def play(u: str, p: str, sid: str):
     item = cache["by_id"].get(sid.split(".")[0])
     if not item:
         raise HTTPException(status_code=404)
-    return await proxy_hls(item["url"], "https://vnic-arm.tail7473dc.ts.net")
+    return RedirectResponse(url=item["url"], status_code=302)
 
 if __name__ == "__main__":
     uvicorn.run(app, host="0.0.0.0", port=8080)
